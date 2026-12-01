@@ -24,7 +24,7 @@ Repository availability and upstream behavior may change. Review upstream docume
 
 ## Productivity & Work
 
-- [Oncourse](https://awesome-mcp.com/en/servers/oncourse) - Hosted exam-preparation service for searching course-specific practice questions, lessons and flashcards\. The public repository contains the connector package and study skills; the backend is hosted by Oncourse\. A limited guest preview is available, with optional OAuth sign-in for account features\. [Source](https://github.com/oncourse-tech/oncourse-claude-plugin).
+- [Oncourse](https://awesome-mcp.com/en/servers/oncourse) - Hosted exam-preparation service for searching course-specific practice questions, lessons and flashcards\. The public repository contains the connector package and study skills; the backend is hosted by Oncourse\. A limited guest preview is available, with optional OAuth sign-in for account features\. [Source](https://github.com/oncourse-tech/oncourse-mcp).
 
 ## Contributing
 
